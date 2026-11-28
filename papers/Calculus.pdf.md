@@ -9,6 +9,8 @@ GLP commit: e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3
 
 I reviewed all 15 pages of the supplied Calculus (20), including the proofs, after the project answered the [review of (19)](https://github.com/udi-shapiro/Grassroots-Audit/pull/222#issuecomment-7239038777). The supplied file is 536,885 bytes and calls the grassroots result Theorem 23. The [public Calculus PDF at the recorded commit](https://github.com/EShapiro2/GLP/blob/e52d72adaf9ceaacb6d515b09541fa4fc11c3cb3/papers/Calculus.pdf) is an earlier 541,553-byte build and calls it Theorem 22. Page and definition numbers below refer to the supplied revision.
 
+The [complete revision (19) review](../calculus/.review-files/Calculus_19_GSC_19_Review.md) and its [numbered finding history](../calculus/contracts.md#review-of-calculus-19-28-november-2026) accompany this edition.
+
 ## Commutation and inheritance
 
 **The two-parent case (pp. 4, 8–9).** Start with Knowledge. Add a unary act Finish, guarded by its holder, that adds `done` if the holder is a person. Add two guarded unary acts by which a person may acquire `left` and `right` independently. All three predicates are primitive. Knowledge supplies Acquaint as the introductory act. West inherits this contract and cites Finish with the additional condition `left`. East does the same with `right`. Both inherits West and East, with no act or citation of its own. These are well-formed contracts under §3.1.
