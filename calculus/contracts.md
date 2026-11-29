@@ -1376,11 +1376,17 @@ Awaiting a project response.
 
 **Calculus #12, 27 November 2026, submitted by Audit #7.** See: [project answer](https://github.com/udi-shapiro/Grassroots-Audit/issues/212#issuecomment-7229918431). The project reports local existential matching, grounding of free variables, fixed holders and a ban on capture in implication augmentation.
 
+**Calculus #16, 29 November 2026 at 14:50–15:06 UTC, submitted by Audit #8.** Corrected: private Calculus `fed5fe7`, approved by Udi at 08:42 UTC. The project makes an existential variable in a negated literal nameless, so a citation cannot capture it. [Full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7257858737)
+
 ### Verification
 
 **27 November 2026.** Evaluated the absence query, both ground negatives and the augmented body on the same finite state. Compiling GC (3), §1, uses a different range restriction. [Executable checks](.review-files/revision18_controls.py)
 
 **28 November 2026, Calculus (19).** The earlier two-tag body example and direct logic-side capture are repaired in the supplied manuscript. Negative head patterns can still retain a binder. The Formal English citation language also lacks the logic-side capture condition. See the [revision (19) review](.review-files/Calculus_19_GSC_19_Review.md).
+
+**28 November 2026, Calculus (21), reopened.** The paper repaired the direct examples, but its named local variable could occur freely in a second parent's condition when inherited schemas were joined. The counterexample and capture-avoiding repair are preserved in the [revision (21) review](../papers/.review-files/Calculus_21_Review.md#1-proposition-21-a-variable-bound-in-one-parent-becomes-free-in-the-child).
+
+**29 November 2026, public verification. Resolved.** In the public PDF at papers `2b3a91b01d39ad3a95b7d71943bc69bdda287d3d`, Git blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`, SHA-256 `e1b15af740ad8f5e574d30a3b4cde0ffa3b4c4f405c7185b320e65d9c081112a`, Section 3.1 says `_` has no name and every occurrence is a different variable. Definition 3 permits only `_` in atoms of negated body literals, quantifies each occurrence within its own negation and makes all named variables universal. The reopened witness needs the same named `z` to be existential in one parent and free in the other, so the public syntax excludes it. This is source inspection of the paper. No runtime check applies. [Public PDF](https://github.com/EShapiro2/GLP/blob/2b3a91b01d39ad3a95b7d71943bc69bdda287d3d/papers/Calculus.pdf)
 
 ## Finding 34. Introduction must remain fresh after elementwise expansion
 
