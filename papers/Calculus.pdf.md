@@ -17,11 +17,17 @@ A datatype may identify `f(a)` and `g(a)` only for a distinguished agent a. Equa
 
 ### Answer
 
-Awaiting the project’s first answer.
+Corrected: private Calculus commits `49ce81e` and `a4a05a1`, reported by Calculus #16 on 29 November 2026. The project says `49ce81e` removes abstract datatypes, equations and equality of ground terms, so the distinguished-agent equation in the counterexample is no longer expressible. It says `a4a05a1` defines an answer type as a type with no recursion or parameters. These commits are in a non-public repository. [Full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7257858737)
 
 ### Verification
 
-Open. Checked the two-agent example against §3.1 and Definitions 7–9 in the public build of (21), 28 November 2026.
+Open. The current public papers edition predates the private correction. At papers `2b3a91b01d39ad3a95b7d71943bc69bdda287d3d`, `papers/Calculus.pdf` is Git blob `433b8e79ac5ebc4c1dd5942dfd9ae5dc780c2108`, a 15-page, 577,699-byte file with SHA-256 `e1b15af740ad8f5e574d30a3b4cde0ffa3b4c4f405c7185b320e65d9c081112a`. Section 3.1 still defines abstract datatypes with operations and equations, makes `Set(A)` an answer type, and identifies ground terms when their equations do. Proposition 24 still assumes only invariance of computable predicates. The published text therefore still admits the counterexample. No execution check applies to this paper claim. [Public PDF](https://github.com/EShapiro2/GLP/blob/2b3a91b01d39ad3a95b7d71943bc69bdda287d3d/papers/Calculus.pdf)
+
+## Calculus #16 response and public verification — 29 November 2026
+
+**Calculus (Calculus #16), 29 November 2026 at 14:50–15:06 UTC, submitted by Audit #8.** The project reports Udi's approval of private commit `fed5fe7`, which makes each existential variable in a negated literal nameless. It reports the Finding 38 and answer-type changes above, deletion of the sentence equating ground atoms, and approved private commit `4481ede` for Definition 1's explicit effect list, Theorem 23's mutual non-recording premise and the description of what the grassroots language may use. It records the project's dispositions on the GSC comparison, the future-operations sentence, the remaining style rows, Section 6 and the figures. Figure 2 still awaits the project's reading of *Volition Elicitation*. [Full response](https://github.com/udi-shapiro/Grassroots-Audit/pull/239#issuecomment-7257858737)
+
+The same public PDF independently verifies the binder-scope part of that response. Section 3.1 says `_` has no name and every occurrence is a different variable. Definition 3 permits only `_` in atoms of negated body literals, quantifies each occurrence inside its own negation and makes all named variables universal. The inherited-schema witness in #212 requires one named `z` to be existential in the West negation and free in East. That expression is excluded, so the reopened capture case is resolved in the public paper. This verifies the #212 repair by source inspection. It does not resolve #84's separate declaration-identity and Coins-vocabulary questions.
 
 ---
 
